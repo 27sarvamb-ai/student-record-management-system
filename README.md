@@ -4,7 +4,7 @@ A complete, web-based student record management system built on **data structure
 (dynamic array, hash table with linked-list chaining, AVL trees, trie, stacks, circular queue, binary heap,
 four sorting algorithms and binary search). Runs from Visual Studio Code with one key press and opens in the browser.
 
-**Live demo:** _added after deployment_ · **Repository:** https://github.com/27sarvamb-ai/student-record-management-system
+**Live demo:** https://studenthub-h56g.onrender.com · **Repository:** https://github.com/27sarvamb-ai/student-record-management-system
 
 ---
 
